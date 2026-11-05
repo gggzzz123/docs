@@ -120,6 +120,15 @@ Now新闻,https://cdn.163189.xyz/163189/now
 寰宇新闻台,http://rihou.cc:555/tv/寰宇新闻
 寰宇新闻台,http://jnzq.ohoyee.com:9080/live/332123-hyxw.m3u8
 
+三立新闻,https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
+
+东森新闻,https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
+
+中视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
+
+VOA,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
+
+翡翠台,http://cc.123.rr.kg/163189/fct
 翡翠台,https://o11.163189.xyz/stream/tvb/fct4k/
 翡翠台,https://o11.163189.xyz/stream/tvb/fct/
 翡翠台,http://cdn6.163189.xyz/163189/fct4k
