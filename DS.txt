@@ -61,8 +61,8 @@
 凤凰香港,http://m.061899.xyz/mg/fhhk
 凤凰香港,http://php.jdshipin.com:8880/smt.php?id=hkphoenix_twn
 
-无线新闻,http://cc.123.rr.kg/163189/wxxw
 无线新闻,http://cc.123.rr.kg/163189/wxxwt
+无线新闻,http://cc.123.rr.kg/163189/wxxw
 无线新闻,http://beishan008.asuscomm.com:8890/bysid/83.m3u8
 无线新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 无线新闻,http://mtayeh.ottb.xyz/live/774710333494/659822672281/58592.m3u8
@@ -93,6 +93,7 @@
 
 中天新闻,https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
 中天新闻,http://111.0.115.129:8081/live/000ztxw.m3u8
+中天新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 中天新闻,http://xiangxiws.vip:6777/qlw.php?key=qq%E7%BE%A4746405779&id=ztxw
 中天新闻,http://173.208.234.146/live/ctinews.m3u8
 中天新闻,http://hsjky.com.cn:8081/live/999ztxw.m3u8
@@ -125,11 +126,8 @@ Now新闻,https://cdn.163189.xyz/163189/now
 寰宇新闻台,http://jnzq.ohoyee.com:9080/live/332123-hyxw.m3u8
 
 三立新闻,https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
-
 东森新闻,https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
-
 中视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
-
 VOA,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 
 翡翠台,http://cc.123.rr.kg/163189/fct
@@ -173,9 +171,7 @@ VOA,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 
 HOY77,http://cdn.163189.xyz/163189/hoy
 HOY77,https://cdn6.101.qzz.io/163189/hoy
-
 香港卫视,http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8
-
 亚洲卫视,https://p2hs.vzan.com/slowlive/821481626725612419/live.m3u8
 亚洲卫视,https://pull-hsbj.vzan.com/v/slowlive_821481626725612419.flv
 TVBJ1,http://aktv.top/AKTV/live/aktv/null-17/AKTV.m3u8
@@ -203,7 +199,6 @@ Discovery Asia,http://61.221.215.25:8800/hls/50/index.m3u8
 动物星球,http://61.221.215.25:8800/hls/57/index.m3u8
 动物星球,https://epg.pw/stream/781aa20d6f614e39bb1004490cccac6cb55acbf4b944444a82473dd06a45e988.m3u8
 动物频道,https://d18dyiwu97wm6q.cloudfront.net/playlist2160p.m3u8
-
 
 
 体育,#genre#
@@ -258,7 +253,6 @@ CCTV16奥林匹克,webview://https://yangshipin.cn/tv/home?pid=600098637
 红牛运动,http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_928.m3u8
 
 
-
 央视,#genre#
 CCTV13新闻,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226717/1.m3u8
 CCTV13新闻,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226717/1.m3u8
@@ -267,6 +261,7 @@ CCTV13新闻,http://hls.netlive.ggff.net/hls/cctv13.m3u8
 CCTV13新闻,webview://https://tv.cctv.com/live/cctv13/
 CCTV13新闻,webview://https://v.lib.tju.edu.cn/tv-show-detail/42
 CCTV13新闻,webview://https://yangshipin.cn/tv/home?pid=600001811
+
 CCTV1综合,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226737/1.m3u8
 CCTV1综合,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226635/1.m3u8
 CCTV1综合,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226736/1.m3u8
@@ -276,52 +271,62 @@ CCTV1综合,http://tv.netlive.ggff.net/cctv1
 CCTV1综合,webview://https://tv.cctv.com/live/cctv1/
 CCTV1综合,webview://https://v.lib.tju.edu.cn/tv-show-detail/3
 CCTV1综合,webview://https://yangshipin.cn/tv/home?pid=600001859
+
 CCTV2财经,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226739/1.m3u8
 CCTV2财经,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226739/1.m3u8
 CCTV2财经,http://hls.netlive.ggff.net/hls/cctv2.m3u8
 CCTV2财经,http://tv.netlive.ggff.net/cctv2
 CCTV2财经,webview://https://tv.cctv.com/live/cctv2/
 CCTV2财经,webview://https://yangshipin.cn/tv/home?pid=600001800
+
 CCTV3综艺,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226720/1.m3u8
 CCTV3综艺,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226720/1.m3u8
 CCTV3综艺,http://hls.netlive.ggff.net/hls/cctv3.m3u8
 CCTV3综艺,webview://https://tv.cctv.com/live/cctv3/
+
 CCTV4中文国际,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226725/1.m3u8
 CCTV4中文国际,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226725/1.m3u8
 CCTV4中文国际,http://hls.netlive.ggff.net/hls/cctv4.m3u8
 CCTV4中文国际,webview://https://tv.cctv.com/live/cctv4/
 CCTV4中文国际,webview://https://yangshipin.cn/tv/home?pid=600001814
+
 CCTV6电影,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226699/1.m3u8
 CCTV6电影,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226699/1.m3u8
 CCTV6电影,http://hls.netlive.ggff.net/hls/cctv6.m3u8
 CCTV6电影,webview://https://tv.cctv.com/live/cctv6/
 CCTV6电影,webview://https://yangshipin.cn/tv/home?pid=600108442
+
 CCTV7国防军事,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226721/1.m3u8
 CCTV7国防军事,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226721/1.m3u8
 CCTV7国防军事,http://hls.netlive.ggff.net/hls/cctv7.m3u8
 CCTV7国防军事,webview://https://tv.cctv.com/live/cctv7/
 CCTV7国防军事,webview://https://yangshipin.cn/tv/home?pid=600004092
+
 CCTV8电视剧,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226715/1.m3u8
 CCTV8电视剧,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226715/1.m3u8
 CCTV8电视剧,http://hls.netlive.ggff.net/hls/cctv8.m3u8
 CCTV8电视剧,webview://https://tv.cctv.com/live/cctv8/
 CCTV8电视剧,webview://https://yangshipin.cn/tv/home?pid=600001803
+
 CCTV9纪录,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226651/1.m3u8
 CCTV9纪录,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226657/1.m3u8
 CCTV9纪录,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226651/1.m3u8
 CCTV9纪录,http://hls.netlive.ggff.net/hls/cctv9.m3u8
 CCTV9纪录,webview://https://tv.cctv.com/live/cctv9/
 CCTV9纪录,webview://https://yangshipin.cn/tv/home?pid=600004078
+
 CCTV10科教,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226708/1.m3u8
 CCTV10科教,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226708/1.m3u8
 CCTV10科教,http://hls.netlive.ggff.net/hls/cctv10.m3u8
 CCTV10科教,webview://https://tv.cctv.com/live/cctv10/
 CCTV10科教,webview://https://yangshipin.cn/tv/home?pid=600001805
+
 CCTV11戏曲,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226714/1.m3u8
 CCTV11戏曲,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226714/1.m3u8
 CCTV11戏曲,http://hls.netlive.ggff.net/hls/cctv11.m3u8
 CCTV11戏曲,webview://https://tv.cctv.com/live/cctv11/
 CCTV11戏曲,webview://https://yangshipin.cn/tv/home?pid=600001806
+
 CCTV12社会与法,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226748/1.m3u8
 CCTV12社会与法,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226723/1.m3u8
 CCTV12社会与法,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226723/1.m3u8
@@ -329,6 +334,7 @@ CCTV12社会与法,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226748/1.m3u8
 CCTV12社会与法,http://hls.netlive.ggff.net/hls/cctv12.m3u8
 CCTV12社会与法,webview://https://tv.cctv.com/live/cctv12/
 CCTV12社会与法,webview://https://yangshipin.cn/tv/home?pid=600001807
+
 CCTV14少儿,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226645/1.m3u8
 CCTV14少儿,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226663/1.m3u8
 CCTV14少儿,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226645/1.m3u8
@@ -336,11 +342,13 @@ CCTV14少儿,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226663/1.m3u8
 CCTV14少儿,http://hls.netlive.ggff.net/hls/cctv14.m3u8
 CCTV14少儿,webview://https://tv.cctv.com/live/cctv14/
 CCTV14少儿,webview://https://yangshipin.cn/tv/home?pid=600001809
+
 CCTV15音乐,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226648/1.m3u8
 CCTV15音乐,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226648/1.m3u8
 CCTV15音乐,http://hls.netlive.ggff.net/hls/cctv15.m3u8
 CCTV15音乐,webview://https://tv.cctv.com/live/cctv15/
 CCTV15音乐,webview://https://yangshipin.cn/tv/home?pid=600001815
+
 CCTV17农业农村,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226660/1.m3u8
 CCTV17农业农村,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226727/1.m3u8
 CCTV17农业农村,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226660/1.m3u8
@@ -348,7 +356,6 @@ CCTV17农业农村,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226727/1.m3u8
 CCTV17农业农村,http://hls.netlive.ggff.net/hls/cctv17.m3u8
 CCTV17农业农村,webview://https://tv.cctv.com/live/cctv17/
 CCTV17农业农村,webview://https://yangshipin.cn/tv/home?pid=600001810
-
 
 
 广东,#genre#
@@ -359,11 +366,13 @@ CCTV17农业农村,webview://https://yangshipin.cn/tv/home?pid=600001810
 广州综合,http://r.jdshipin.com/iR6Gq
 广州综合,https://tencentplaywebsite.gztv.com/live/zonghes.m3u8?txSecret=751b5ecd94a0d9d34c7e37e25bb8b27a&txTime=193108637cb
 广州综合,https://tencentplaywebsite.gztv.com/live/zonghes.m3u8?txSecret=d72d936bf62b0a339550f4a032555ba4&txTime=195d6337ab0
+
 广州新闻,http://php.jdshipin.com:8880/gztv.php?id=xinwen
 广州新闻,http://tp88.cn/IPTV/guangdong/gztv.php?id=xinwen
 广州新闻,http://tencentplaygzrb01.gztv.com/live/xinwen.m3u8
 广州新闻,webview://https://app.gztv.com/plusshare/#/tvDetail?code=3002
 广州新闻,https://tencentplaywebsite.gztv.com/live/xinwen.m3u8?txSecret=5ff1096b35315317f7faae1e10e2c590&txTime=195d62d709d
+
 南国都市,http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
 南国都市,https://tencentplaywebsite.gztv.com/live/nanguodushi.m3u8?txSecret=a2793a0c35b33608fff2a38d2246ce5d&txTime=195d62d709d
 南国都市,http://tencentplaygzrb01.gztv.com/live/nanguodushi.m3u8
@@ -373,10 +382,12 @@ CCTV17农业农村,webview://https://yangshipin.cn/tv/home?pid=600001810
 南国都市,http://php.jdshipin.com:8880/gztv.php?id=shenghuo
 南国都市,http://php.jdshipin.com:8880/PLTV/iptv.php?id=gzngds
 南国都市,http://php.jdshipin.com:8880/gztv.php?id=shenghuo
+
 广州法治,http://tencentplaygzrb01.gztv.com/live/fazhi.m3u8
 广州法治,http://tp88.cn/IPTV/guangdong/gztv.php?id=fazhi
 广州法治,http://php.jdshipin.com:8880/gztv.php?id=fazhi
 广州法治,https://tencentplay.gztv.com/live/fazhi.m3u8?txSecret=491c40d07978ba7046704a7844042ff6&txTime=19019f3714e
+
 广东卫视,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221227161/1.m3u8
 广东卫视,http://hls.netlive.ggff.net/hls/gdws.m3u8
 广东卫视,http://115.29.208.41:34567/gd.php?id=2567
@@ -384,11 +395,13 @@ CCTV17农业农村,webview://https://yangshipin.cn/tv/home?pid=600001810
 广东卫视,http://115.29.208.41:34567/gd.php?id=1182
 广东卫视,webview://https://www.gdtv.cn/tvChannelDetail/43
 广东卫视,webview://https://yangshipin.cn/tv/home?pid=600002485
+
 广东新闻,http://m.061899.xyz/mg/gdxw
 广东新闻,http://go.bkpcp.top/mg/gdxw
 广东新闻,http://115.29.208.41:34567/gd.php?id=45
 广东新闻,http://115.29.208.41:34567/gd.php?id=1186
 广东新闻,webview://https://www.gdtv.cn/tvChannelDetail/45
+
 广东珠江,http://m.061899.xyz/mg/gdzj
 广东珠江,http://go.bkpcp.top/mg/gdzj
 广东珠江,http://r.jdshipin.com/sE5vO
@@ -397,6 +410,7 @@ CCTV17农业农村,webview://https://yangshipin.cn/tv/home?pid=600001810
 广东珠江,http://115.29.208.41:34567/gd.php?id=44
 广东珠江,http://115.29.208.41:34567/gd.php?id=1183
 广东珠江,webview://https://www.gdtv.cn/tvChannelDetail/44
+
 大湾区卫视,http://119.123.77.106:8086/hls/29/index.m3u8
 大湾区卫视,http://119.123.177.183:8086/hls/29/index.m3u8
 大湾区卫视,http://115.29.208.41:34567/gd.php?id=51
@@ -412,36 +426,47 @@ CCTV17农业农村,webview://https://yangshipin.cn/tv/home?pid=600001810
 大湾区卫视,http://113.15.109.216:59901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
 大湾区卫视,http://120.46.223.160/PHP/MG.php?id=608917627
 大湾区卫视,webview://https://www.gdtv.cn/tvChannelDetail/51
+
 大湾区卫视(海外版),http://115.29.208.41:34567/gd.php?id=46
 大湾区卫视(海外版),http://115.29.208.41:34567/gd.php?id=1191
 大湾区卫视(海外版),webview://https://www.gdtv.cn/tvChannelDetail/56
+
 广东4K超高清,http://115.29.208.41:34567/gd.php?id=1198
 广东4K超高清,webview://https://www.gdtv.cn/tvChannelDetail/16
+
 广东民生,http://m.061899.xyz/mg/gdms
 广东民生,http://go.bkpcp.top/mg/gdms
 广东民生,http://push-rtmp-hs-spe-f5.douyincdn.com/live/guangdong_ms.flv
 广东民生,http://115.29.208.41:34567/gd.php?id=48
 广东民生,http://115.29.208.41:34567/gd.php?id=1185
 广东民生,webview://https://www.gdtv.cn/tvChannelDetail/48
+
 岭南戏曲,http://115.29.208.41:34567/gd.php?id=15
 岭南戏曲,http://115.29.208.41:34567/gd.php?id=2510
 岭南戏曲,webview://https://www.gdtv.cn/tvChannelDetail/15
+
 广东少儿,http://115.29.208.41:34567/gd.php?id=54
 广东少儿,http://115.29.208.41:34567/gd.php?id=1200
 广东少儿,webview://https://www.gdtv.cn/tvChannelDetail/54
+
 嘉佳卡通,http://115.29.208.41:34567/gd.php?id=66
 嘉佳卡通,http://115.29.208.41:34567/gd.php?id=1187
 嘉佳卡通,webview://https://www.gdtv.cn/tvChannelDetail/66
+
 广东移动,http://115.29.208.41:34567/gd.php?id=74
 广东移动,http://115.29.208.41:34567/gd.php?id=2463
 广东移动,webview://https://www.gdtv.cn/tvChannelDetail/74
+
 广东台经典剧,webview://https://www.gdtv.cn/tvChannelDetail/100
+
 广东影视,http://m.061899.xyz/mg/gdys
 广东影视,http://go.bkpcp.top/mg/gdys
 广东影视,http://115.29.208.41:34567/gd.php?id=53
 广东影视,http://115.29.208.41:34567/gd.php?id=1199
 广东影视,webview://https://www.gdtv.cn/tvChannelDetail/53
+
 纪录片,webview://https://www.gdtv.cn/tvChannelDetail/94
+
 深圳卫视,http://120.198.234.195:8088/000000001001/1.m3u8?cmcc_cid=PLTV/651/224/3221227595&HlsProfileId=1
 深圳卫视,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226688/1.m3u8
 深圳卫视,webview://https://www.sztv.com.cn/dianshi.shtml?id=7867
@@ -477,7 +502,6 @@ CCTV17农业农村,webview://https://yangshipin.cn/tv/home?pid=600001810
 清远文旅生活,webview://https://h5.qyrb.cn/h5/nfzmy-television-and-radio/#/?channelId=3
 韶关,webview://https://www.sgmsw.cn/v/tv?spm=0.0.0.0.nRYAvk&id=SB05RIYZOU8JR418AUQOF62CAJQ08D0E
 肇庆综合,webview://https://zqh5.xjrb.com/h5/nfzmy-television-and-radio/#/?channelId=33
-
 
 
 广东省外,#genre#
@@ -753,7 +777,6 @@ CCTV17农业农村,webview://https://yangshipin.cn/tv/home?pid=600001810
 爱院线,http://[2409:8087:5e08:24::12]:6610/000000001000/2000000004000000034/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000004000000034&IASHttpSessionId=OTT19019320240419154124000281
 
 
-
 咪咕gsl,#genre#
 咪咕直播-1,http://gslbserv.itv.cmvideo.cn/0000000000001000/3000000001000005308/1.m3u8?livemode=1&stbId=d6b37bad0e0ee378ed6d0f249450411d&channel-id=FifastbLive&Contentid=3000000001000005308
 咪咕直播-2,http://gslbserv.itv.cmvideo.cn/0000000000001000/3000000001000005969/1.m3u8?livemode=1&stbId=d6b37bad0e0ee378ed6d0f249450411d&channel-id=FifastbLive&Contentid=3000000001000005969
@@ -806,7 +829,6 @@ CCTV17农业农村,webview://https://yangshipin.cn/tv/home?pid=600001810
 咪咕直播-49,http://gslbserv.itv.cmvideo.cn/0000000000001000/3000000010000031669/1.m3u8?livemode=1&stbId=101a2c0063f1765b7aa406b24919ce5d&channel-id=FifastbLive&Contentid=3000000010000031669
 
 
-
 咪咕-仅移动,#genre#
 咪咕-01,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226905/1.m3u8
 咪咕-02,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226909/1.m3u8
@@ -857,7 +879,6 @@ CCTV17农业农村,webview://https://yangshipin.cn/tv/home?pid=600001810
 咪咕4K-1,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226991/1.m3u8
 咪咕4K-2,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226989/1.m3u8
 咪咕4K-3,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226938/1.m3u8
-
 
 
 咪咕rrs03-移动可用,#genre#
@@ -913,14 +934,16 @@ CCTV17农业农村,webview://https://yangshipin.cn/tv/home?pid=600001810
 咪咕4K-2,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226991/1.m3u8
 
 
-
 电台,#genre#
-RFI法国国际广播电台,http://rfichinois96k.ice.infomaniak.ch/rfichinois-96k.mp3
-RFI法国国际广播电台,http://rfienchinois64k.ice.infomaniak.ch/rfienchinois-64.mp3
+RFI法国96K,http://rfichinois96k.ice.infomaniak.ch/rfichinois-96k.mp3
+RFI法国64K,http://rfienchinois64k.ice.infomaniak.ch/rfienchinois-64.mp3
 星岛A1中文电台,https://s1.voscast.com:10451/stream
 星岛A1中文电台,http://s2.voscast.com:9530/
 2ac澳洲华人第一台(粤语台),http://s1.voscast.com:10442/stream
 CRI环球资讯广播,https://satellitepull.cnr.cn/live/wxhqzx01/playlist.m3u8
+AsiaFM亚洲粤语台96K,http://yyt.asiafm.net:8000/asiafm
+怀集音乐之声,http://live.xmcdn.com/live/1205/64.m3u8
+两广之声音乐台,https://lhttp.qtfm.cn/live/20500149/64k.mp3
 香港新城电台资讯台,http://live.ximalaya.com/radio-first-page-app/live/1011/64.m3u8
 香港电台第一台,http://rthkradio1-live.akamaized.net/hls/live/2035313/radio1/index_64_a.m3u8
 香港电台第一台,https://rthkaudio1-lh.akamaihd.net/i/radio1_1@355864/master.m3u8
