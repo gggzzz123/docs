@@ -58,8 +58,8 @@
 凤凰香港,http://free.cnlive.club/channel/n49654430.m3u8
 凤凰香港,http://m.061899.xyz/mg/fhhk
 凤凰香港,http://php.jdshipin.com:8880/smt.php?id=hkphoenix_twn
-无线新闻,http://cc.123.rr.kg/163189/wxxwt
 无线新闻,http://cc.123.rr.kg/163189/wxxw
+无线新闻,http://cc.123.rr.kg/163189/wxxwt
 无线新闻,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8
 无线新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 无线新闻,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=153399
